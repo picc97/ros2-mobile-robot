@@ -1,0 +1,25 @@
+[0.860s] Invoking command in '/home/francescopicc/ros2-mobile-robot/src/turtle_basics': PYTHONPATH=/home/francescopicc/ros2-mobile-robot/build/turtle_basics/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/francescopicc/ros2-mobile-robot/install/turtle_basics/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/turtle_basics build --build-base /home/francescopicc/ros2-mobile-robot/build/turtle_basics/build install --record /home/francescopicc/ros2-mobile-robot/build/turtle_basics/install.log --install-scripts $base/lib/turtle_basics --single-version-externally-managed install_data
+[1.093s] running egg_info
+[1.111s] writing ../../build/turtle_basics/turtle_basics.egg-info/PKG-INFO
+[1.114s] writing dependency_links to ../../build/turtle_basics/turtle_basics.egg-info/dependency_links.txt
+[1.114s] writing entry points to ../../build/turtle_basics/turtle_basics.egg-info/entry_points.txt
+[1.115s] writing requirements to ../../build/turtle_basics/turtle_basics.egg-info/requires.txt
+[1.115s] writing top-level names to ../../build/turtle_basics/turtle_basics.egg-info/top_level.txt
+[1.150s] reading manifest file '../../build/turtle_basics/turtle_basics.egg-info/SOURCES.txt'
+[1.150s] adding license file 'LICENSE'
+[1.151s] writing manifest file '../../build/turtle_basics/turtle_basics.egg-info/SOURCES.txt'
+[1.151s] running build
+[1.151s] running build_py
+[1.153s] running install
+[1.158s] running install_lib
+[1.177s] byte-compiling /home/francescopicc/ros2-mobile-robot/install/turtle_basics/lib/python3.12/site-packages/turtle_basics/setup.py to setup.cpython-312.pyc
+[1.178s] Sorry: IndentationError: unexpected indent (setup.py, line 1)
+[1.178s] running install_data
+[1.178s] running install_egg_info
+[1.197s] removing '/home/francescopicc/ros2-mobile-robot/install/turtle_basics/lib/python3.12/site-packages/turtle_basics-0.0.0-py3.12.egg-info' (and everything under it)
+[1.197s] Copying ../../build/turtle_basics/turtle_basics.egg-info to /home/francescopicc/ros2-mobile-robot/install/turtle_basics/lib/python3.12/site-packages/turtle_basics-0.0.0-py3.12.egg-info
+[1.199s] running install_scripts
+[1.314s] Installing circle_publisher script to /home/francescopicc/ros2-mobile-robot/install/turtle_basics/lib/turtle_basics
+[1.314s] Installing pose_subscriber script to /home/francescopicc/ros2-mobile-robot/install/turtle_basics/lib/turtle_basics
+[1.315s] writing list of installed files to '/home/francescopicc/ros2-mobile-robot/build/turtle_basics/install.log'
+[1.337s] Invoked command in '/home/francescopicc/ros2-mobile-robot/src/turtle_basics' returned '0': PYTHONPATH=/home/francescopicc/ros2-mobile-robot/build/turtle_basics/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/francescopicc/ros2-mobile-robot/install/turtle_basics/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/turtle_basics build --build-base /home/francescopicc/ros2-mobile-robot/build/turtle_basics/build install --record /home/francescopicc/ros2-mobile-robot/build/turtle_basics/install.log --install-scripts $base/lib/turtle_basics --single-version-externally-managed install_data
